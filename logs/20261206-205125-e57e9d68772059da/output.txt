@@ -79,3 +79,84 @@ True
 === #27 ===
 False
 False
+=== #28 ===
+True
+True
+=== #29 ===
+False
+True
+=== #30 ===
+True
+False
+=== #31 ===
+True
+True
+=== #32 ===
+False
+False
+=== #33 ===
+False
+True
+=== #34 ===
+True
+False
+=== #35 ===
+False
+True
+=== #36 ===
+False
+False
+=== #37 ===
+True
+True
+=== #38 ===
+False
+True
+=== #39 ===
+True
+False
+=== #40 ===
+True
+True
+=== #41 ===
+False
+False
+=== #42 ===
+False
+True
+=== #43 ===
+True
+False
+=== #44 ===
+False
+True
+=== #45 ===
+False
+False
+=== #46 ===
+True
+True
+=== #47 ===
+False
+True
+=== #48 ===
+True
+False
+=== #49 ===
+True
+True
+=== #50 ===
+False
+False
+=== #51 ===
+False
+True
+=== #52 ===
+True
+False
+=== #53 ===
+False
+True
+=== #54 ===
+False
+False

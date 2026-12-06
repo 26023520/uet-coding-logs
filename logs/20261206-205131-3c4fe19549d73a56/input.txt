@@ -40,3 +40,45 @@ show seem
 abb bba
 === #21 ===
 ab aa
+=== #22 ===
+egg add
+=== #23 ===
+paper title
+=== #24 ===
+foo bar
+=== #25 ===
+show same
+=== #26 ===
+show seem
+=== #27 ===
+abb bba
+=== #28 ===
+ab aa
+=== #29 ===
+egg add
+=== #30 ===
+paper title
+=== #31 ===
+foo bar
+=== #32 ===
+show same
+=== #33 ===
+show seem
+=== #34 ===
+abb bba
+=== #35 ===
+ab aa
+=== #36 ===
+egg add
+=== #37 ===
+paper title
+=== #38 ===
+foo bar
+=== #39 ===
+show same
+=== #40 ===
+show seem
+=== #41 ===
+abb bba
+=== #42 ===
+ab aa
