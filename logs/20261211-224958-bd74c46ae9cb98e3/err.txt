@@ -1,0 +1,40 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-mepwpkv1\main.py", line 11, in <module>
+    res=sum_scores_by_course(records)
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-mepwpkv1\main.py", line 4, in sum_scores_by_course
+    result[course]=result.get(course,0)+score
+                   ^^^^^^
+NameError: name 'result' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-yo7eeuj9\main.py", line 11, in <module>
+    res=sum_scores_by_course(records)
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-yo7eeuj9\main.py", line 5, in sum_scores_by_course
+    return result
+           ^^^^^^
+NameError: name 'result' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-_uy3eri5\main.py", line 11, in <module>
+    res=sum_scores_by_course(records)
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-_uy3eri5\main.py", line 4, in sum_scores_by_course
+    result[course]=result.get(course,0)+score
+                   ^^^^^^
+NameError: name 'result' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-axvu3ewi\main.py", line 11, in <module>
+    res=sum_scores_by_course(records)
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-axvu3ewi\main.py", line 4, in sum_scores_by_course
+    result[course]=result.get(course,0)+score
+                   ^^^^^^
+NameError: name 'result' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-h6krxhzw\main.py", line 11, in <module>
+    res=sum_scores_by_course(records)
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-h6krxhzw\main.py", line 4, in sum_scores_by_course
+    result[course]=result.get(course,0)+score
+                   ^^^^^^
+NameError: name 'result' is not defined

@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-eip_7ows\main.py", line 8, in <module>
+    if num>0:
+       ^^^^^
+TypeError: '>' not supported between instances of 'list' and 'int'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-uhrdx7sb\main.py", line 8, in <module>
+    if num>0:
+       ^^^^^
+TypeError: '>' not supported between instances of 'list' and 'int'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-4yrbnukn\main.py", line 8, in <module>
+    if num>0:
+       ^^^^^
+TypeError: '>' not supported between instances of 'list' and 'int'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-qv71bc5q\main.py", line 8, in <module>
+    if num>0:
+       ^^^^^
+TypeError: '>' not supported between instances of 'list' and 'int'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-fdv1nffh\main.py", line 8, in <module>
+    if num>0:
+       ^^^^^
+TypeError: '>' not supported between instances of 'list' and 'int'

@@ -1,0 +1,5 @@
+tuple=tuple(map(int,input().split()))
+tuple1=tuple(x for x in tuple if x%2==0)
+tuple2=tuple(x for x in tuple if x%2!=0)
+print(tuple1)
+print(tuple2)

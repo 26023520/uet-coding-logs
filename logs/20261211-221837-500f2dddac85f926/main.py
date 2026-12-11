@@ -1,0 +1,5 @@
+so=tuple(map(int,input().split()))
+chan=tuple(x for x in so if x%2==0)
+le=tuple(x for x in so if x%2!=0)
+print(chan)
+print(le)

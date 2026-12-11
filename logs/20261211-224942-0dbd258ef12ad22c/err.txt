@@ -1,0 +1,32 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-pjd52ty2\main.py", line 9, in <module>
+    course.score=input().split()
+    ^^^^^^
+NameError: name 'course' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-phf4he2b\main.py", line 11, in <module>
+    res=sum_scores_by_course(records)
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-phf4he2b\main.py", line 5, in sum_scores_by_course
+    return result
+           ^^^^^^
+NameError: name 'result' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-qr14knwz\main.py", line 9, in <module>
+    course.score=input().split()
+    ^^^^^^
+NameError: name 'course' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-vfg4pxwt\main.py", line 9, in <module>
+    course.score=input().split()
+    ^^^^^^
+NameError: name 'course' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-5ymfcqx3\main.py", line 9, in <module>
+    course.score=input().split()
+    ^^^^^^
+NameError: name 'course' is not defined

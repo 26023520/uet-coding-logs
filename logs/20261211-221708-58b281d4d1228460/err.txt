@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-6m5005bf\main.py", line 2, in <module>
+    tuple1=tuple(x for x in tuple if x%2==0)
+TypeError: 'tuple' object is not callable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-cui1l01p\main.py", line 2, in <module>
+    tuple1=tuple(x for x in tuple if x%2==0)
+TypeError: 'tuple' object is not callable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-yrlmir70\main.py", line 2, in <module>
+    tuple1=tuple(x for x in tuple if x%2==0)
+TypeError: 'tuple' object is not callable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-jz0y537u\main.py", line 2, in <module>
+    tuple1=tuple(x for x in tuple if x%2==0)
+TypeError: 'tuple' object is not callable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-p2yn1hml\main.py", line 2, in <module>
+    tuple1=tuple(x for x in tuple if x%2==0)
+TypeError: 'tuple' object is not callable

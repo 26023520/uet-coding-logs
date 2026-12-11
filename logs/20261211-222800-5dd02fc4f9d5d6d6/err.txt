@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-p7own13o\main.py", line 8
+    new_d={key;value for key, value in d.items() if avlue>k}
+              ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-t2kuhi1e\main.py", line 8
+    new_d={key;value for key, value in d.items() if avlue>k}
+              ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-ttna3459\main.py", line 8
+    new_d={key;value for key, value in d.items() if avlue>k}
+              ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-i8ja19x7\main.py", line 8
+    new_d={key;value for key, value in d.items() if avlue>k}
+              ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-8n6iqzce\main.py", line 8
+    new_d={key;value for key, value in d.items() if avlue>k}
+              ^
+SyntaxError: invalid syntax
